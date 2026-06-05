@@ -1,0 +1,44 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Builds
+dist/
+build/
+*.tsbuildinfo
+
+# Env
+.env
+.env.local
+.env.*.local
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Drizzle
+apps/api/drizzle/meta/_journal.bak
+
+# iOS
+apps/ios-widget/**/build/
+apps/ios-widget/**/DerivedData/
+apps/ios-widget/**/*.xcuserstate
+apps/ios-widget/**/xcuserdata/
+
+# Android
+apps/android-widget/.gradle/
+apps/android-widget/build/
+apps/android-widget/**/build/
+apps/android-widget/local.properties
+apps/android-widget/.idea/
+apps/android-widget/captures/

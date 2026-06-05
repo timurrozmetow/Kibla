@@ -1,0 +1,25 @@
+{
+  "name": "kibla-admin",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Админ-панель задач фирмы + виджеты iOS/Android",
+  "workspaces": [
+    "packages/*",
+    "apps/api",
+    "apps/web"
+  ],
+  "scripts": {
+    "build:shared": "npm run build --workspace @kibla/shared",
+    "dev:api": "npm run dev --workspace @kibla/api",
+    "dev:web": "npm run dev --workspace @kibla/web",
+    "build:api": "npm run build --workspace @kibla/api",
+    "build:web": "npm run build --workspace @kibla/web",
+    "build": "npm run build:shared && npm run build:api && npm run build:web",
+    "db:generate": "npm run db:generate --workspace @kibla/api",
+    "db:migrate": "npm run db:migrate --workspace @kibla/api",
+    "start": "npm run start --workspace @kibla/api"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

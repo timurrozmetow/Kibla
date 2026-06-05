@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kibla Widget</string>
+    <string name="widget_name">Kibla: задачи</string>
+    <string name="widget_description">Сводка по активным задачам и прогрессу</string>
+</resources>
