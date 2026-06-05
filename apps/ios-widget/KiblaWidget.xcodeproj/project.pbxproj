@@ -1,0 +1,421 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A1000010000000000000001 /* KiblaAppApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000001 /* KiblaAppApp.swift */; };
+		A1000010000000000000002 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000002 /* ContentView.swift */; };
+		A1000010000000000000003 /* Config.swift in Sources (app) */ = {isa = PBXBuildFile; fileRef = A1000000000000000000003 /* Config.swift */; };
+		A1000010000000000000004 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000004 /* Assets.xcassets */; };
+		A1000010000000000000010 /* KiblaWidgetBundle.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000010 /* KiblaWidgetBundle.swift */; };
+		A1000010000000000000011 /* KiblaWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000011 /* KiblaWidget.swift */; };
+		A1000010000000000000012 /* SummaryModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000012 /* SummaryModel.swift */; };
+		A1000010000000000000013 /* SummaryService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000013 /* SummaryService.swift */; };
+		A1000010000000000000014 /* Color+Hex.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000014 /* Color+Hex.swift */; };
+		A1000010000000000000015 /* Config.swift in Sources (ext) */ = {isa = PBXBuildFile; fileRef = A1000000000000000000003 /* Config.swift */; };
+		A1000010000000000000020 /* KiblaWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = A1000000000000000000B02 /* KiblaWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		A1000000000000000000C01 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A1000000000000000000000 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A1000000000000000000A02;
+			remoteInfo = KiblaWidgetExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		A1000000000000000000D01 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				A1000010000000000000020 /* KiblaWidgetExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		A1000000000000000000001 /* KiblaAppApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KiblaAppApp.swift; sourceTree = "<group>"; };
+		A1000000000000000000002 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		A1000000000000000000003 /* Config.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Config.swift; sourceTree = "<group>"; };
+		A1000000000000000000004 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A1000000000000000000005 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A1000000000000000000010 /* KiblaWidgetBundle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KiblaWidgetBundle.swift; sourceTree = "<group>"; };
+		A1000000000000000000011 /* KiblaWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KiblaWidget.swift; sourceTree = "<group>"; };
+		A1000000000000000000012 /* SummaryModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SummaryModel.swift; sourceTree = "<group>"; };
+		A1000000000000000000013 /* SummaryService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SummaryService.swift; sourceTree = "<group>"; };
+		A1000000000000000000014 /* Color+Hex.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Color+Hex.swift"; sourceTree = "<group>"; };
+		A1000000000000000000015 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A1000000000000000000B01 /* KiblaApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = KiblaApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A1000000000000000000B02 /* KiblaWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = KiblaWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A1000000000000000000E01 /* Frameworks (app) */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A1000000000000000000E02 /* Frameworks (ext) */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A1000000000000000000F00 /* Root */ = {
+			isa = PBXGroup;
+			children = (
+				A1000000000000000000F01 /* KiblaApp */,
+				A1000000000000000000F02 /* KiblaWidgetExtension */,
+				A1000000000000000000F03 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A1000000000000000000F01 /* KiblaApp */ = {
+			isa = PBXGroup;
+			children = (
+				A1000000000000000000001 /* KiblaAppApp.swift */,
+				A1000000000000000000002 /* ContentView.swift */,
+				A1000000000000000000003 /* Config.swift */,
+				A1000000000000000000004 /* Assets.xcassets */,
+				A1000000000000000000005 /* Info.plist */,
+			);
+			path = KiblaApp;
+			sourceTree = "<group>";
+		};
+		A1000000000000000000F02 /* KiblaWidgetExtension */ = {
+			isa = PBXGroup;
+			children = (
+				A1000000000000000000010 /* KiblaWidgetBundle.swift */,
+				A1000000000000000000011 /* KiblaWidget.swift */,
+				A1000000000000000000012 /* SummaryModel.swift */,
+				A1000000000000000000013 /* SummaryService.swift */,
+				A1000000000000000000014 /* Color+Hex.swift */,
+				A1000000000000000000015 /* Info.plist */,
+			);
+			path = KiblaWidgetExtension;
+			sourceTree = "<group>";
+		};
+		A1000000000000000000F03 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A1000000000000000000B01 /* KiblaApp.app */,
+				A1000000000000000000B02 /* KiblaWidgetExtension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A1000000000000000000A01 /* KiblaApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A1000000000000000000901 /* Build configuration list for PBXNativeTarget "KiblaApp" */;
+			buildPhases = (
+				A1000000000000000000701 /* Sources */,
+				A1000000000000000000E01 /* Frameworks (app) */,
+				A1000000000000000000801 /* Resources */,
+				A1000000000000000000D01 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A1000000000000000000C02 /* PBXTargetDependency */,
+			);
+			name = KiblaApp;
+			productName = KiblaApp;
+			productReference = A1000000000000000000B01 /* KiblaApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A1000000000000000000A02 /* KiblaWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A1000000000000000000902 /* Build configuration list for PBXNativeTarget "KiblaWidgetExtension" */;
+			buildPhases = (
+				A1000000000000000000702 /* Sources */,
+				A1000000000000000000E02 /* Frameworks (ext) */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = KiblaWidgetExtension;
+			productName = KiblaWidgetExtension;
+			productReference = A1000000000000000000B02 /* KiblaWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A1000000000000000000000 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					A1000000000000000000A01 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+					A1000000000000000000A02 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = A1000000000000000000900 /* Build configuration list for PBXProject "KiblaWidget" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A1000000000000000000F00 /* Root */;
+			productRefGroup = A1000000000000000000F03 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A1000000000000000000A01 /* KiblaApp */,
+				A1000000000000000000A02 /* KiblaWidgetExtension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A1000000000000000000801 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1000010000000000000004 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A1000000000000000000701 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1000010000000000000001 /* KiblaAppApp.swift in Sources */,
+				A1000010000000000000002 /* ContentView.swift in Sources */,
+				A1000010000000000000003 /* Config.swift in Sources (app) */,
+				A1000010000000000000012 /* SummaryModel.swift in Sources */,
+				A1000010000000000000013 /* SummaryService.swift in Sources */,
+				A1000010000000000000014 /* Color+Hex.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A1000000000000000000702 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1000010000000000000010 /* KiblaWidgetBundle.swift in Sources */,
+				A1000010000000000000011 /* KiblaWidget.swift in Sources */,
+				A1000010000000000000015 /* Config.swift in Sources (ext) */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		A1000000000000000000C02 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A1000000000000000000A02 /* KiblaWidgetExtension */;
+			targetProxy = A1000000000000000000C01 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		A1000000000000000000951 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		A1000000000000000000952 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_OPTIMIZATION_LEVEL = s;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		A1000000000000000000953 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = KiblaApp/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.kibla.KiblaApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A1000000000000000000954 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = KiblaApp/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.kibla.KiblaApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		A1000000000000000000955 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = KiblaWidgetExtension/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Kibla;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.kibla.KiblaApp.KiblaWidgetExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A1000000000000000000956 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = KiblaWidgetExtension/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Kibla;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.kibla.KiblaApp.KiblaWidgetExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A1000000000000000000900 /* Build configuration list for PBXProject "KiblaWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A1000000000000000000951 /* Debug */,
+				A1000000000000000000952 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A1000000000000000000901 /* Build configuration list for PBXNativeTarget "KiblaApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A1000000000000000000953 /* Debug */,
+				A1000000000000000000954 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A1000000000000000000902 /* Build configuration list for PBXNativeTarget "KiblaWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A1000000000000000000955 /* Debug */,
+				A1000000000000000000956 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A1000000000000000000000 /* Project object */;
+}
